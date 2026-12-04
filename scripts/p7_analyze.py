@@ -132,8 +132,11 @@ def main() -> None:
     xc = pd.read_csv(RES / "retrieval_crosscheck.csv")
     tp = pd.read_csv(RES / "title_probe.csv")
     ledger_path = ROOT / "data/cache/request_ledger.jsonl"
-    ledger = (sum(1 for _ in open(ledger_path, encoding="utf-8")) if ledger_path.exists()
-              else "447 (ledger not included)")
+    if ledger_path.exists():
+        ledger = sum(1 for _ in open(ledger_path, encoding="utf-8"))
+    else:  # fresh clone: the ledger is local-only; use the recorded final count
+        import yaml
+        ledger = yaml.safe_load(open(ROOT / "config.yaml", encoding="utf-8"))["requests_used_final"]
     fig = figure(bt)
 
     allrow = bt[bt.question_type == "ALL"][["metric", "n", "n_nan", "mean", "median", "ci95_low",

@@ -30,3 +30,7 @@ budget_plan:   # planned endpoint requests per phase
   p4_latency: 40
   p4_title_probe: 250
   p4_topk: 30
+
+# Endpoint requests used for the whole project, as counted in data/cache/request_ledger.jsonl
+# (the ledger itself is local and not in the repository).
+requests_used_final: 447
