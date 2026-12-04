@@ -1,0 +1,7 @@
+metric,vs,n,spearman_rho,p_value,mean_metric_when_hit,mean_metric_when_miss
+context_precision,doc_hit,51,0.399,0.0037,0.517,0.0
+context_precision,mrr,51,0.195,0.171,0.517,0.0
+context_precision,page_hit,51,0.402,0.0035,0.572,0.215
+context_recall,doc_hit,51,0.49,0.0003,0.676,0.0
+context_recall,mrr,51,0.301,0.0316,0.676,0.0
+context_recall,page_hit,51,0.35,0.0119,0.705,0.361

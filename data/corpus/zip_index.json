@@ -1,0 +1,922 @@
+[
+{
+"filename": "papers/",
+"size": 0,
+"csize": 0
+},
+{
+"filename": "papers/018 - What Should We Engineer in Prompts.pdf",
+"size": 28446607,
+"csize": 3229775
+},
+{
+"filename": "papers/009 - A qualitative shift in AI capabilities.pdf",
+"size": 468303,
+"csize": 350972
+},
+{
+"filename": "papers/022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf",
+"size": 1492560,
+"csize": 1347640
+},
+{
+"filename": "papers/021 - Guidelines for Human-AI Interaction.pdf",
+"size": 1890910,
+"csize": 1741145
+},
+{
+"filename": "papers/043 - Agent Harness for Large Language Model Agents.pdf",
+"size": 20186319,
+"csize": 19799103
+},
+{
+"filename": "papers/003 - Can AI Expand the Human Mind.pdf",
+"size": 2174127,
+"csize": 2124285
+},
+{
+"filename": "papers/026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf",
+"size": 683183,
+"csize": 516127
+},
+{
+"filename": "papers/024 - The Metacognitive Demands and Opportunities of Generative AI.pdf",
+"size": 1764394,
+"csize": 1533257
+},
+{
+"filename": "papers/023 - A model for types and levels of human interaction with automation.pdf",
+"size": 164963,
+"csize": 137987
+},
+{
+"filename": "papers/025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf",
+"size": 1270071,
+"csize": 1212435
+},
+{
+"filename": "papers/035 - Agent Design Patterns for Assistance Systems in various Domains.pdf",
+"size": 266724,
+"csize": 245454
+},
+{
+"filename": "papers/029 - Sufficient Context.pdf",
+"size": 970808,
+"csize": 784571
+},
+{
+"filename": "papers/164 - AI Agent Traps.pdf",
+"size": 638617,
+"csize": 528528
+},
+{
+"filename": "papers/078 - Whose Personae.pdf",
+"size": 1234390,
+"csize": 1194409
+},
+{
+"filename": "papers/067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf",
+"size": 1226745,
+"csize": 1124551
+},
+{
+"filename": "papers/052 - Creating General User Models from Computer Use.pdf",
+"size": 17657341,
+"csize": 13142475
+},
+{
+"filename": "papers/045 - Agentless.pdf",
+"size": 1812279,
+"csize": 1267952
+},
+{
+"filename": "papers/103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf",
+"size": 4304808,
+"csize": 4113779
+},
+{
+"filename": "papers/055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf",
+"size": 1392861,
+"csize": 1094461
+},
+{
+"filename": "papers/122 - Cradle.pdf",
+"size": 19638938,
+"csize": 18063167
+},
+{
+"filename": "papers/118 - RedAgent.pdf",
+"size": 4779638,
+"csize": 4099768
+},
+{
+"filename": "papers/058 - Agent Harness for Large Language Model Agents.pdf",
+"size": 20186319,
+"csize": 19799103
+},
+{
+"filename": "papers/129 - The potential existential threat of large language models to online survey research.pdf",
+"size": 8917051,
+"csize": 3158498
+},
+{
+"filename": "papers/165 - MELON.pdf",
+"size": 921120,
+"csize": 879893
+},
+{
+"filename": "papers/175 - WOLF.pdf",
+"size": 277936,
+"csize": 262405
+},
+{
+"filename": "papers/139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf",
+"size": 5156927,
+"csize": 4208511
+},
+{
+"filename": "papers/178 - Molt Dynamics.pdf",
+"size": 239297,
+"csize": 191646
+},
+{
+"filename": "papers/172 - Ethical Coordination of LLM Multi-Agent Systems.pdf",
+"size": 3228157,
+"csize": 2751934
+},
+{
+"filename": "papers/173 - AI bots are flooding researchers with requests for money and time.pdf",
+"size": 204480,
+"csize": 134794
+},
+{
+"filename": "papers/016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf",
+"size": 319200,
+"csize": 244768
+},
+{
+"filename": "papers/017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+"size": 633805,
+"csize": 512477
+},
+{
+"filename": "papers/019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf",
+"size": 8514610,
+"csize": 4972661
+},
+{
+"filename": "papers/001 - Attention Is All You Need.pdf",
+"size": 569417,
+"csize": 485381
+},
+{
+"filename": "papers/002 - More Agents Is All You Need.pdf",
+"size": 1393247,
+"csize": 1115195
+},
+{
+"filename": "papers/004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf",
+"size": 2292903,
+"csize": 2122000
+},
+{
+"filename": "papers/005 - AI Agents That Matter.pdf",
+"size": 1235369,
+"csize": 1063358
+},
+{
+"filename": "papers/006 - Prompt engineering as a new 21st century skill.pdf",
+"size": 851389,
+"csize": 669843
+},
+{
+"filename": "papers/007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf",
+"size": 1811892,
+"csize": 1677299
+},
+{
+"filename": "papers/008 - A Survey on Large Language Model based Autonomous Agents.pdf",
+"size": 5788348,
+"csize": 5529542
+},
+{
+"filename": "papers/010 - Measuring AI agent autonomy in practice.pdf",
+"size": 719577,
+"csize": 577613
+},
+{
+"filename": "papers/011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf",
+"size": 17865678,
+"csize": 13202313
+},
+{
+"filename": "papers/012 - A warning about \u2018model welfare\u2019.pdf",
+"size": 1260557,
+"csize": 970999
+},
+{
+"filename": "papers/013 - The Value of Prompting Skills.pdf",
+"size": 1007208,
+"csize": 953437
+},
+{
+"filename": "papers/014 - Kimi K2.5 Visual Agentic Intelligence.pdf",
+"size": 8484545,
+"csize": 7777515
+},
+{
+"filename": "papers/015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf",
+"size": 5035926,
+"csize": 4843171
+},
+{
+"filename": "papers/020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf",
+"size": 3103035,
+"csize": 2823012
+},
+{
+"filename": "papers/027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf",
+"size": 618247,
+"csize": 424588
+},
+{
+"filename": "papers/028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+"size": 424964,
+"csize": 343113
+},
+{
+"filename": "papers/030 - Language Models Do Not Embed Numbers Continuously.pdf",
+"size": 7869659,
+"csize": 7628430
+},
+{
+"filename": "papers/031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf",
+"size": 6157062,
+"csize": 4994625
+},
+{
+"filename": "papers/032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf",
+"size": 1655906,
+"csize": 1468281
+},
+{
+"filename": "papers/033 - A practical guide to building agents.pdf",
+"size": 7335065,
+"csize": 6598168
+},
+{
+"filename": "papers/034 - Building effective agents.pdf",
+"size": 1844146,
+"csize": 1505901
+},
+{
+"filename": "papers/036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf",
+"size": 1565716,
+"csize": 910025
+},
+{
+"filename": "papers/037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf",
+"size": 633805,
+"csize": 512477
+},
+{
+"filename": "papers/038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf",
+"size": 591097,
+"csize": 464203
+},
+{
+"filename": "papers/039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf",
+"size": 424964,
+"csize": 343113
+},
+{
+"filename": "papers/040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf",
+"size": 5124497,
+"csize": 4289401
+},
+{
+"filename": "papers/041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf",
+"size": 2552313,
+"csize": 2451770
+},
+{
+"filename": "papers/042 - Self-Compacting Language Model Agents.pdf",
+"size": 851119,
+"csize": 803414
+},
+{
+"filename": "papers/044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf",
+"size": 1078140,
+"csize": 909838
+},
+{
+"filename": "papers/046 - Automated Design of Agentic Systems.pdf",
+"size": 801981,
+"csize": 546824
+},
+{
+"filename": "papers/047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf",
+"size": 1699148,
+"csize": 1313355
+},
+{
+"filename": "papers/048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf",
+"size": 2080628,
+"csize": 1714680
+},
+{
+"filename": "papers/049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf",
+"size": 2084840,
+"csize": 1590027
+},
+{
+"filename": "papers/050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf",
+"size": 379726,
+"csize": 288700
+},
+{
+"filename": "papers/051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf",
+"size": 2313268,
+"csize": 2075724
+},
+{
+"filename": "papers/053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf",
+"size": 14062353,
+"csize": 13812022
+},
+{
+"filename": "papers/054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf",
+"size": 47432625,
+"csize": 43793315
+},
+{
+"filename": "papers/056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf",
+"size": 5545249,
+"csize": 5008394
+},
+{
+"filename": "papers/057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf",
+"size": 1394691,
+"csize": 1015640
+},
+{
+"filename": "papers/059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf",
+"size": 1021120,
+"csize": 912877
+},
+{
+"filename": "papers/060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf",
+"size": 1528536,
+"csize": 1207984
+},
+{
+"filename": "papers/061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf",
+"size": 3512322,
+"csize": 2807314
+},
+{
+"filename": "papers/062 - Why Do Multi-Agent LLM Systems Fail.pdf",
+"size": 1188307,
+"csize": 905283
+},
+{
+"filename": "papers/063 - Towards a Science of Scaling Agent Systems.pdf",
+"size": 3441951,
+"csize": 2995793
+},
+{
+"filename": "papers/064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf",
+"size": 3571809,
+"csize": 3055758
+},
+{
+"filename": "papers/065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf",
+"size": 460814,
+"csize": 344153
+},
+{
+"filename": "papers/066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf",
+"size": 4921783,
+"csize": 4276958
+},
+{
+"filename": "papers/068 - Generative Agents Interactive Simulacra of Human Behavior.pdf",
+"size": 11947867,
+"csize": 11439250
+},
+{
+"filename": "papers/069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf",
+"size": 786642,
+"csize": 744558
+},
+{
+"filename": "papers/070 - LLM Social Simulations Are a Promising Research Method.pdf",
+"size": 578292,
+"csize": 346684
+},
+{
+"filename": "papers/071 - LLM Agents can Autonomously Hack Websites.pdf",
+"size": 632984,
+"csize": 545376
+},
+{
+"filename": "papers/072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf",
+"size": 21180209,
+"csize": 20322978
+},
+{
+"filename": "papers/073 - ChatDev Communicative Agents for Software Development.pdf",
+"size": 3342208,
+"csize": 3078819
+},
+{
+"filename": "papers/074 - Multi-Agent Collaboration via Evolving Orchestration.pdf",
+"size": 7407808,
+"csize": 6752911
+},
+{
+"filename": "papers/075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf",
+"size": 907273,
+"csize": 726578
+},
+{
+"filename": "papers/076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf",
+"size": 7049647,
+"csize": 5595672
+},
+{
+"filename": "papers/077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf",
+"size": 4941226,
+"csize": 4514789
+},
+{
+"filename": "papers/079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf",
+"size": 4577995,
+"csize": 4301347
+},
+{
+"filename": "papers/080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf",
+"size": 16237598,
+"csize": 16060486
+},
+{
+"filename": "papers/081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf",
+"size": 7967865,
+"csize": 6964600
+},
+{
+"filename": "papers/082 - The Anatomy of a Personal Health Agent.pdf",
+"size": 93741931,
+"csize": 92319877
+},
+{
+"filename": "papers/083 - Towards autonomous medical artificial intelligence agents.pdf",
+"size": 14502663,
+"csize": 11322971
+},
+{
+"filename": "papers/084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf",
+"size": 8923691,
+"csize": 7792958
+},
+{
+"filename": "papers/085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf",
+"size": 3385201,
+"csize": 2772084
+},
+{
+"filename": "papers/086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf",
+"size": 1674780,
+"csize": 1478373
+},
+{
+"filename": "papers/087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf",
+"size": 1080070,
+"csize": 685591
+},
+{
+"filename": "papers/088 - Towards Execution-Grounded Automated AI Research.pdf",
+"size": 1252803,
+"csize": 682635
+},
+{
+"filename": "papers/089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf",
+"size": 793243,
+"csize": 540103
+},
+{
+"filename": "papers/090 - Recursive self-improvement of AI research agents.pdf",
+"size": 737558,
+"csize": 713935
+},
+{
+"filename": "papers/091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",
+"size": 32898632,
+"csize": 32252853
+},
+{
+"filename": "papers/092 - Reimagining research papers as interactive and reliable AI agents.pdf",
+"size": 14067355,
+"csize": 12976710
+},
+{
+"filename": "papers/093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf",
+"size": 1689738,
+"csize": 1580616
+},
+{
+"filename": "papers/094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf",
+"size": 1612908,
+"csize": 1536689
+},
+{
+"filename": "papers/095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf",
+"size": 1231161,
+"csize": 1167581
+},
+{
+"filename": "papers/096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf",
+"size": 26009762,
+"csize": 21749476
+},
+{
+"filename": "papers/097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf",
+"size": 24380642,
+"csize": 23178247
+},
+{
+"filename": "papers/098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf",
+"size": 42568953,
+"csize": 41546803
+},
+{
+"filename": "papers/099 - Democratizing AI scientists using ToolUniverse.pdf",
+"size": 1986558,
+"csize": 1680038
+},
+{
+"filename": "papers/100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf",
+"size": 4734161,
+"csize": 4529150
+},
+{
+"filename": "papers/101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf",
+"size": 2959967,
+"csize": 2646768
+},
+{
+"filename": "papers/102 - A Survey of Vibe Coding with Large Language Models.pdf",
+"size": 4232725,
+"csize": 3427448
+},
+{
+"filename": "papers/104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf",
+"size": 5666564,
+"csize": 4993690
+},
+{
+"filename": "papers/105 - Exploring the role of large language models in the scienti\ufb01c method from hypothesis to discovery.pdf",
+"size": 985244,
+"csize": 584044
+},
+{
+"filename": "papers/106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf",
+"size": 27861293,
+"csize": 27463194
+},
+{
+"filename": "papers/107 - LLM Agents as Social Scientists A Human\u2013AI Collaborative Platform for Social Science Automation.pdf",
+"size": 5602673,
+"csize": 5417229
+},
+{
+"filename": "papers/109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf",
+"size": 1971556,
+"csize": 1843497
+},
+{
+"filename": "papers/110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf",
+"size": 2457855,
+"csize": 1552787
+},
+{
+"filename": "papers/111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf",
+"size": 1238420,
+"csize": 1144217
+},
+{
+"filename": "papers/112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf",
+"size": 624102,
+"csize": 548376
+},
+{
+"filename": "papers/113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf",
+"size": 991820,
+"csize": 824740
+},
+{
+"filename": "papers/114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf",
+"size": 4893396,
+"csize": 4351338
+},
+{
+"filename": "papers/115 - Can AI Prompt Humans Multimodal Agents Prompt Players\u2019 Game Actions and Show Consequences to Raise Sustainability Awaren.pdf",
+"size": 18860278,
+"csize": 18509847
+},
+{
+"filename": "papers/116 - LARP Language-Agent Role Play for Open-World Games.pdf",
+"size": 4403155,
+"csize": 3885043
+},
+{
+"filename": "papers/117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf",
+"size": 758350,
+"csize": 643443
+},
+{
+"filename": "papers/119 - Agents of Chaos.pdf",
+"size": 6520680,
+"csize": 5854215
+},
+{
+"filename": "papers/120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf",
+"size": 5941648,
+"csize": 4882316
+},
+{
+"filename": "papers/121 - Context Engineering for AI Agents in Open-Source Software.pdf",
+"size": 814869,
+"csize": 710047
+},
+{
+"filename": "papers/123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf",
+"size": 1358743,
+"csize": 1167819
+},
+{
+"filename": "papers/124 - Data Interpreter An LLM Agent For Data Science.pdf",
+"size": 5250306,
+"csize": 4671557
+},
+{
+"filename": "papers/125 - Autodata An agentic data scientist to create high quality synthetic data.pdf",
+"size": 7561523,
+"csize": 7417818
+},
+{
+"filename": "papers/126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf",
+"size": 14929411,
+"csize": 11387235
+},
+{
+"filename": "papers/127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf",
+"size": 444136,
+"csize": 432977
+},
+{
+"filename": "papers/128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf",
+"size": 18830859,
+"csize": 14503903
+},
+{
+"filename": "papers/130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf",
+"size": 3845869,
+"csize": 3080846
+},
+{
+"filename": "papers/131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf",
+"size": 2751327,
+"csize": 2567714
+},
+{
+"filename": "papers/133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf",
+"size": 883339,
+"csize": 424336
+},
+{
+"filename": "papers/134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf",
+"size": 415272,
+"csize": 359412
+},
+{
+"filename": "papers/135 - Humanity's Last Exam.pdf",
+"size": 2014199,
+"csize": 1911484
+},
+{
+"filename": "papers/136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf",
+"size": 7449988,
+"csize": 6989021
+},
+{
+"filename": "papers/137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf",
+"size": 12428285,
+"csize": 11533465
+},
+{
+"filename": "papers/138 - Self-Preference Bias in LLM-As-A-Judge.pdf",
+"size": 1742061,
+"csize": 1505280
+},
+{
+"filename": "papers/140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf",
+"size": 3365665,
+"csize": 2175855
+},
+{
+"filename": "papers/141 - \u03c42-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+"size": 1243001,
+"csize": 963251
+},
+{
+"filename": "papers/142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf",
+"size": 1769852,
+"csize": 1479171
+},
+{
+"filename": "papers/143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf",
+"size": 1604768,
+"csize": 1217131
+},
+{
+"filename": "papers/144 - Agents' Last Exam.pdf",
+"size": 23528629,
+"csize": 22786154
+},
+{
+"filename": "papers/145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf",
+"size": 591939,
+"csize": 504440
+},
+{
+"filename": "papers/146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf",
+"size": 812724,
+"csize": 709064
+},
+{
+"filename": "papers/147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf",
+"size": 396540,
+"csize": 290182
+},
+{
+"filename": "papers/148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",
+"size": 2773926,
+"csize": 1971501
+},
+{
+"filename": "papers/149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf",
+"size": 2957137,
+"csize": 2430599
+},
+{
+"filename": "papers/150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf",
+"size": 552628,
+"csize": 497999
+},
+{
+"filename": "papers/151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf",
+"size": 411873,
+"csize": 294940
+},
+{
+"filename": "papers/152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf",
+"size": 32362970,
+"csize": 27938760
+},
+{
+"filename": "papers/153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf",
+"size": 8149716,
+"csize": 7392489
+},
+{
+"filename": "papers/154 - Agents Are Systems, Not Models Rethinking Agentic Evaluation.pdf",
+"size": 765959,
+"csize": 717338
+},
+{
+"filename": "papers/155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf",
+"size": 666527,
+"csize": 378317
+},
+{
+"filename": "papers/156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf",
+"size": 9128123,
+"csize": 8486084
+},
+{
+"filename": "papers/157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf",
+"size": 3696766,
+"csize": 3067640
+},
+{
+"filename": "papers/158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf",
+"size": 3617894,
+"csize": 2672584
+},
+{
+"filename": "papers/159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf",
+"size": 900328,
+"csize": 770206
+},
+{
+"filename": "papers/160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf",
+"size": 292542,
+"csize": 240501
+},
+{
+"filename": "papers/161 - Can Large Language Models Develop Gambling Addiction.pdf",
+"size": 1242600,
+"csize": 852736
+},
+{
+"filename": "papers/162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf",
+"size": 416330,
+"csize": 338974
+},
+{
+"filename": "papers/163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf",
+"size": 1296478,
+"csize": 1143273
+},
+{
+"filename": "papers/166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf",
+"size": 1121283,
+"csize": 868720
+},
+{
+"filename": "papers/167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf",
+"size": 27981657,
+"csize": 18739042
+},
+{
+"filename": "papers/168 - AI Agents Enable Adaptive Computer Worms.pdf",
+"size": 1605092,
+"csize": 1245828
+},
+{
+"filename": "papers/169 - Ctrl-Z Controlling AI Agents via Resampling.pdf",
+"size": 2802744,
+"csize": 2491703
+},
+{
+"filename": "papers/170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf",
+"size": 5902894,
+"csize": 5859079
+},
+{
+"filename": "papers/171 - Towards Understanding Sycophancy in Language Models.pdf",
+"size": 1383108,
+"csize": 1052342
+},
+{
+"filename": "papers/174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf",
+"size": 327469,
+"csize": 268760
+},
+{
+"filename": "papers/176 - Emergence of human-like polarization among large language model agents.pdf",
+"size": 45506528,
+"csize": 45114918
+},
+{
+"filename": "papers/177 - Emergent Abilities of Large Language Models.pdf",
+"size": 842905,
+"csize": 654946
+},
+{
+"filename": "papers/179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf",
+"size": 13272794,
+"csize": 10283198
+},
+{
+"filename": "papers/180 - Latent Collaboration in Multi-Agent Systems.pdf",
+"size": 4280040,
+"csize": 3906114
+},
+{
+"filename": "papers/181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",
+"size": 10865419,
+"csize": 9996672
+},
+{
+"filename": "papers/182 - The Ethics of Advanced AI Assistants.pdf",
+"size": 16568090,
+"csize": 15035672
+},
+{
+"filename": "papers/183 - We need a new ethics for a world of AI agents.pdf",
+"size": 296955,
+"csize": 275275
+},
+{
+"filename": "papers/108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf",
+"size": 987148,
+"csize": 940207
+},
+{
+"filename": "papers/132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf",
+"size": 9281134,
+"csize": 8660684
+}
+]

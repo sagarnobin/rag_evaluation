@@ -1,0 +1,12 @@
+source,reported_page,best_page,best_containment,containment_on_reported,containment_on_next,offset,chunk_words
+175 - WOLF.pdf,9,9,1.0,1.0,0.0,0,186
+175 - WOLF.pdf,3,3,1.0,1.0,0.0,0,207
+175 - WOLF.pdf,9,9,0.746,0.746,0.222,0,175
+175 - WOLF.pdf,2,2,1.0,1.0,0.0,0,214
+175 - WOLF.pdf,2,2,1.0,1.0,0.0,0,191
+048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf,24,24,0.7,0.7,0.033,0,18
+048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf,42,43,0.874,0.099,0.874,1,103
+005 - AI Agents That Matter.pdf,14,14,1.0,1.0,0.018,0,103
+044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf,24,25,0.443,0.162,0.443,1,118
+084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf,11,11,0.488,0.488,0.488,0,209
+089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf,6,7,0.537,0.351,0.537,1,167

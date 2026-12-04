@@ -1,0 +1,30 @@
+pdf_name,n_pages,n_words,words_per_page,low_text_pages,low_text_page_list,hyphen_linebreaks,scanned_suspect
+001 - Attention Is All You Need.pdf,11,5001,455,0,[],13,False
+004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf,12,8119,677,0,[],151,False
+012 - A warning about ‘model welfare’.pdf,84,29989,357,0,[],9,False
+017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf,33,17108,518,0,[],19,False
+019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf,21,12075,575,0,[],9,False
+024 - The Metacognitive Demands and Opportunities of Generative AI.pdf,24,23228,968,0,[],28,False
+026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf,10,6998,700,0,[],175,False
+050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf,16,6138,384,0,[],53,False
+053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf,12,10603,884,0,[],125,False
+060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf,12,10844,904,0,[],146,False
+067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf,16,14017,876,0,[],220,False
+072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf,85,40933,482,0,[],258,False
+082 - The Anatomy of a Personal Health Agent.pdf,148,54016,365,10,"[57, 59, 60, 78, 99, 100, 119, 120, 121, 122]",260,False
+087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf,19,10104,532,0,[],10,False
+"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf",25,15500,620,1,[24],10,False
+106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf,106,32207,304,0,[],918,False
+113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf,30,11303,377,0,[],103,False
+114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf,25,17577,703,0,[],396,False
+116 - LARP Language-Agent Role Play for Open-World Games.pdf,12,6167,514,0,[],21,False
+122 - Cradle.pdf,68,33962,499,0,[],169,False
+124 - Data Interpreter An LLM Agent For Data Science.pdf,29,11614,400,1,[25],36,False
+125 - Autodata An agentic data scientist to create high quality synthetic data.pdf,28,15180,542,0,[],9,False
+140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf,47,30380,646,0,[],27,False
+147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf,19,8992,473,0,[],7,False
+"148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf",84,29335,349,2,"[20, 80]",480,False
+157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf,71,35157,495,2,"[66, 71]",34,False
+164 - AI Agent Traps.pdf,25,14076,563,0,[],507,False
+"181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf",92,55100,599,0,[],272,False
+182 - The Ethics of Advanced AI Assistants.pdf,273,172407,632,1,[6],85,False

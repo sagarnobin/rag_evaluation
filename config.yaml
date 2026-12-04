@@ -1,0 +1,32 @@
+# Non-secret configuration. Secrets (URLs, keys, model ids) live in .env.
+seed: 42
+
+endpoint:
+  max_concurrency: 2          # brief allows 2-3; we stay at 2
+  timeout_s: 120
+  max_retries: 3              # on 429 / 502 only
+  backoff_initial_s: 5        # exponential: 5, 10, 20
+  budget_hard_stop: 950       # ledger-enforced, includes development
+  cache_dir: data/cache/endpoint
+  ledger_path: data/cache/request_ledger.jsonl
+
+lehmus:
+  ragas_max_workers: 4
+  judge_max_tokens: 4096
+  timeout_s: 300
+  embed_max_tokens: 512
+  cache_dir: data/cache/judge
+
+paths:
+  recon_log: data/raw/recon.jsonl
+  raw_responses: data/raw/raw_responses.jsonl
+  system_tests: data/raw/system_tests.jsonl
+
+budget_plan:   # planned endpoint requests per phase
+  p0_recon: 40
+  p0_dev: 60
+  p3_collect: 170
+  p4_error_compat: 30
+  p4_latency: 40
+  p4_title_probe: 250
+  p4_topk: 30

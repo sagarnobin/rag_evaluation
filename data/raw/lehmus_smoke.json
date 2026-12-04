@@ -1,0 +1,108 @@
+{
+  "embeddings": {
+    "dim": 1024,
+    "usage_short": {
+      "prompt_tokens": 7,
+      "total_tokens": 7,
+      "completion_tokens": 0,
+      "prompt_tokens_details": null
+    },
+    "long_words": 973,
+    "long_input": {
+      "ok": false,
+      "error": "BadRequestError: Error code: 400 - This model's maximum context length is 512 tokens. However, you requested 0 output tokens and your prompt contains at least 513 input tokens, for a total of at least 513 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_"
+    },
+    "embed_safe_long_input": {
+      "ok": true,
+      "dim": 1024
+    }
+  },
+  "logprobs": [
+    {
+      "model_role": "small",
+      "content": "pass",
+      "logprobs_returned": true,
+      "first_token_top": [
+        [
+          "pass",
+          -0.001
+        ],
+        [
+          "Pass",
+          -7.032
+        ],
+        [
+          "PASS",
+          -17.501
+        ],
+        [
+          "passed",
+          -19.688
+        ],
+        [
+          "\\",
+          -20.47
+        ]
+      ],
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 31,
+        "total_tokens": 33,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "model_role": "judge",
+      "content": "pass",
+      "logprobs_returned": true,
+      "first_token_top": [
+        [
+          "<|channel|>",
+          0.0
+        ],
+        [
+          "<|constrain|>",
+          -20.375
+        ],
+        [
+          " ",
+          -23.0
+        ],
+        [
+          " (",
+          -23.875
+        ],
+        [
+          "<|message|>",
+          -24.625
+        ]
+      ],
+      "usage": {
+        "completion_tokens": 79,
+        "prompt_tokens": 85,
+        "total_tokens": 164,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      }
+    }
+  ],
+  "faithfulness": [
+    {
+      "model_role": "judge",
+      "score": 0.9,
+      "reason": null,
+      "seconds": 16.9
+    },
+    {
+      "model_role": "small",
+      "score": 1.0,
+      "reason": null,
+      "seconds": 12.7
+    }
+  ],
+  "answer_relevancy": {
+    "score": 0.9242500938281548,
+    "seconds": 9.6
+  }
+}

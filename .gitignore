@@ -1,0 +1,20 @@
+# secrets and local environment
+.env
+.evn
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+
+# report source: only the final PDF is published
+*.docx
+
+# local caches, downloaded papers and extracted paper text (regenerable with p1_corpus.py)
+data/cache/
+data/corpus/papers/
+data/corpus/pages/
+data/testset/chunks.jsonl
+
+# run logs
+*.log
